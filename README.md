@@ -1,4 +1,4 @@
-# arthearth5-maker
+# arthearthe5-maker
 # Hi, I'm a Data Analytics Enthusiast 👋
 
 ### Turning Data into Meaningful Business Insights
