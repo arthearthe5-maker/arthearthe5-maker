@@ -28,7 +28,7 @@ I'm passionate about Data Analytics, Python programming, data visualization and 
 - Developed seven visualizations.
 - Created an interactive five-page Streamlit dashboard.
 
-[View Project on GitHub](https://github.com/arthearth5-maker/CommerceIQ-Ecommerce-Analytics)
+[View Project on GitHub](https://github.com/arthearthe5-maker/CommerceIQ-Ecommerce-Analytics)
 
 [🚀 Live Dashboard](https://commerceiq-ecommerce-analytics-tzbosbmw3dxgodtelfsfft.streamlit.app/)
 
